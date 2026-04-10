@@ -1,0 +1,124 @@
+{
+  "steps": [
+    {
+      "id": 1,
+      "meshKey": "pump_protection",
+      "action": "remover",
+      "actionLabel": "Remova a proteção de segurança (NR-12)",
+      "hint": "A proteção fica sobre o acoplamento. Parafusos recartilhados — sem ferramentas.",
+      "audio": "step_01.mp3",
+      "torque": null,
+      "ferramenta": "Remoção manual"
+    },
+    {
+      "id": 2,
+      "meshKey": "drive_coupling",
+      "action": "remover",
+      "actionLabel": "Desconecte o acoplamento de mandíbulas",
+      "hint": "Chave Allen 10mm. Marque a posição antes de remover para realinhamento.",
+      "audio": "step_02.mp3",
+      "torque": "45 N·m",
+      "ferramenta": "Chave Allen 10mm"
+    },
+    {
+      "id": 3,
+      "meshKey": "pump_coupling",
+      "action": "remover",
+      "actionLabel": "Retire a tampa da carcaça (sucção)",
+      "hint": "Chave de boca 17mm nos parafusos perimetrais. Sequência em cruz.",
+      "audio": "step_03.mp3",
+      "torque": "35 N·m",
+      "ferramenta": "Chave de boca 17mm"
+    },
+    {
+      "id": 4,
+      "meshKey": "wear_ring",
+      "action": "remover",
+      "actionLabel": "Extraia o anel de desgaste",
+      "hint": "Use o extrator hidráulico. Meça a folga nominal 0,35-0,40mm antes de remover.",
+      "audio": "step_04.mp3",
+      "torque": null,
+      "ferramenta": "Paquímetro + extrator hidráulico"
+    },
+    {
+      "id": 5,
+      "meshKey": "pump_impeller",
+      "action": "remover",
+      "actionLabel": "Remova o rotor da bomba",
+      "hint": "Chave de pino Ø8mm + extrator. Atenção: porca com rosca à esquerda.",
+      "audio": "step_05.mp3",
+      "torque": null,
+      "ferramenta": "Chave de pino Ø8mm + extrator"
+    },
+    {
+      "id": 6,
+      "meshKey": "pump_packing_gland",
+      "action": "remover",
+      "actionLabel": "Afrouxe o prensa-gaxeta",
+      "hint": "Duas chaves de boca 19mm. Afrouxar uniformemente para não torcer o flange.",
+      "audio": "step_06.mp3",
+      "torque": "25 N·m",
+      "ferramenta": "Chave de boca 19mm (2 un.)"
+    },
+    {
+      "id": 7,
+      "meshKey": "pump_lantern_ring",
+      "action": "remover",
+      "actionLabel": "Retire o anel lanterna",
+      "hint": "Introdutor de gaxeta. O anel distribui líquido de barreira — anote sua posição exata.",
+      "audio": "step_07.mp3",
+      "torque": null,
+      "ferramenta": "Introdutor de gaxeta"
+    },
+    {
+      "id": 8,
+      "meshKey": "pump_packing_set",
+      "action": "remover",
+      "actionLabel": "Extraia o conjunto de gaxetas",
+      "hint": "Extrator de gaxeta. São 4 anéis — remova um a um sem danificar a câmara.",
+      "audio": "step_08.mp3",
+      "torque": null,
+      "ferramenta": "Extrator de gaxeta"
+    },
+    {
+      "id": 9,
+      "meshKey": "seal_chamber",
+      "action": "inspecionar",
+      "actionLabel": "Inspecione a câmara de selagem",
+      "hint": "Verifique marcas de desgaste no eixo e na parede da câmara. Rugosidade Ra ≤ 0,8μm.",
+      "audio": "step_09.mp3",
+      "torque": null,
+      "ferramenta": "Micrômetro externo 25-50mm"
+    },
+    {
+      "id": 10,
+      "meshKey": "bearing_cover",
+      "action": "remover",
+      "actionLabel": "Abra a tampa do rolamento",
+      "hint": "Chave de boca 13mm. Verifique o O-ring antes de remover — se houver vazamento de óleo, substitua.",
+      "audio": "step_10.mp3",
+      "torque": "30 N·m",
+      "ferramenta": "Chave de boca 13mm"
+    },
+    {
+      "id": 11,
+      "meshKey": "shaft",
+      "action": "remover",
+      "actionLabel": "Retire o eixo do mancal",
+      "hint": "Medir diâmetro Ø35mm antes de extrair. Rugosidade Ra ≤ 0,8μm na zona de vedação.",
+      "audio": "step_11.mp3",
+      "torque": null,
+      "ferramenta": "Micrômetro externo 25-50mm"
+    },
+    {
+      "id": 12,
+      "meshKey": "pump_casing",
+      "action": "inspecionar",
+      "actionLabel": "Inspecione a carcaça da bomba",
+      "hint": "Verifique erosão na voluta e desgaste nas paredes. Use lanterna e espelho articulado.",
+      "audio": "step_12.mp3",
+      "torque": null,
+      "ferramenta": "Lanterna + espelho articulado"
+    }
+  ]
+}
